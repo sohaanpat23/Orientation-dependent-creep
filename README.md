@@ -1,8 +1,8 @@
 <img width="606" height="760" alt="image" src="https://github.com/user-attachments/assets/325b1d9a-6614-4ad7-ba52-33f62634e1ee" />
 
-Bachelor's Thesis Grade : A+ (10/10)
+Bachelor's Thesis Grade : A+ (10.0/10.0)
 
-# Orientation-dependent-creep: Orientation-Dependent Creep Life Evaluation of Ni- based singel crystal superalloys.
+
 
 This repository contains a specialized **Physics-Informed Neural Network (PINN)** framework designed for evaluating and predicting the creep rupture life of single-crystal Nickel-based superalloys, with a specific focus on orientation dependency.
 
