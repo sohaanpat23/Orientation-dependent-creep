@@ -1,4 +1,4 @@
-# Ori-dependent-creep: Orientation-Dependent Creep Life Evaluation of Ni- based singel crystal superalloys.
+# Orientation-dependent-creep: Orientation-Dependent Creep Life Evaluation of Ni- based singel crystal superalloys.
 
 This repository contains a specialized **Physics-Informed Neural Network (PINN)** framework designed for evaluating and predicting the creep rupture life of single-crystal Nickel-based superalloys, with a specific focus on orientation dependency.
 
