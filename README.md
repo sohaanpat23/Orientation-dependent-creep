@@ -1,5 +1,5 @@
 <img width="606" height="760" alt="image" src="https://github.com/user-attachments/assets/325b1d9a-6614-4ad7-ba52-33f62634e1ee" />
-
+# Bachelor's Thesis Grade : A+ (10/10)
 
 # Orientation-dependent-creep: Orientation-Dependent Creep Life Evaluation of Ni- based singel crystal superalloys.
 
